@@ -1,5 +1,3 @@
-# Conventional Commit Messages 
-
 ## Commit Formats
 
 ### Default
